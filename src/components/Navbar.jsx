@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { BsPerson } from 'react-icons/bs';
-import SignIn from './SignIn';
 import { AiOutlineClose } from 'react-icons/ai';
 import { HiOutlineMenuAlt4 } from 'react-icons/hi';
 
